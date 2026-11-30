@@ -33,8 +33,8 @@ dependencies {
     implementation 'org.junit.platform:junit-platform-engine'
 
     testImplementation 'org.assertj:assertj-core:3.27.7'
-    testImplementation 'com.approvaltests:approvaltests:31.1.0'
-    testImplementation 'org.mockito:mockito-core:5.24.0'
+    testImplementation 'com.approvaltests:approvaltests:31.3.0'
+    testImplementation 'org.mockito:mockito-core:5.25.0'
     testImplementation 'org.junit.jupiter:junit-jupiter-params'
 }
 
