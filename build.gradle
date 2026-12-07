@@ -24,7 +24,7 @@ kotlin {
 
 dependencies {
     // Import JUnit BOM to manage all JUnit-related dependency versions
-    implementation platform('org.junit:junit-bom:5.14.4')
+    implementation platform('org.junit:junit-bom:5.14.5')
     
     api 'io.github.lsd-consulting:lsd-core:9.0.2'
     implementation 'org.junit.jupiter:junit-jupiter-api'
